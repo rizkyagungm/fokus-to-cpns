@@ -1,0 +1,236 @@
+// For each revised item, the correct answer (or the 5-point TKP response) comes first.
+// The other TKP responses follow in descending score order.
+export const revisions = {
+  2: {
+    prompt: 'Pemerintah daerah menjajaki kerja sama pengolahan hasil tani dengan mitra luar negeri. Mitra menawarkan akses pasar tetapi meminta hak menentukan pemasok lokal. Kebijakan mana yang paling mencerminkan nasionalisme?',
+    options: [
+      'Rundingkan akses pasar dengan syarat keputusan pemasok tetap mengikuti aturan Indonesia.',
+      'Terima hak pilih pemasok untuk mitra, tetapi tetapkan jumlah pembelian hasil tani lokal.',
+      'Tunda kerja sama sampai semua kebutuhan modal bisa dipenuhi oleh pihak dalam negeri.',
+      'Bagi kewenangan memilih pemasok dengan mitra, lalu minta persetujuan kelompok tani.',
+      'Batasi mitra pada promosi produk agar pemilihan pemasok tidak menjadi bahan perundingan.',
+    ],
+    explanation: 'Perundingan akses pasar tetap menjaga kewenangan Indonesia menetapkan aturan pemilihan pemasok. Kuota pembelian maupun persetujuan kelompok tani tidak menggantikan kewenangan tersebut.',
+  },
+  8: {
+    prompt: 'Anda menemukan angka keliru pada laporan publik yang sudah terbit. Minggu ini dua instansi akan mengutipnya. Data sumber sudah diverifikasi. Tindakan mana yang paling mencerminkan integritas saat memperbaiki laporan?',
+    options: [
+      'Terbitkan koreksi bertanggal dan beri tahu kedua instansi yang akan mengutip laporan.',
+      'Unggah versi yang benar dengan tanggal baru dan jadikan versi itu rujukan situs.',
+      'Kirim angka koreksi kepada kedua instansi, lalu perbaiki laporan pada edisi berikutnya.',
+      'Tarik laporan sementara dan unggah kembali setelah kedua instansi memperbarui dokumen.',
+      'Tambahkan catatan bahwa angka sedang ditinjau, lalu bahas koreksi saat evaluasi rutin.',
+    ],
+    explanation: 'Koreksi bertanggal membuat perubahan dapat ditelusuri oleh publik. Memberi tahu pihak yang akan mengutip juga mencegah penyebaran angka lama. Mengganti unggahan saja belum memberi penjelasan kepada pengguna versi sebelumnya.',
+  },
+  15: {
+    prompt: 'Dalam keadaan darurat, posko meminta relawan kesehatan membantu karena petugas terbatas. Anda terlatih mencatat kondisi korban dan memberi pertolongan dasar. Tindakan mana yang paling sesuai dengan peran bela negara Anda?',
+    options: [
+      'Koordinasikan penempatan dengan posko, tangani pertolongan dasar, dan rujuk kasus di luar kompetensi.',
+      'Datangi lokasi terdekat, berikan pertolongan dasar, lalu laporkan kebutuhan tambahan setelah kegiatan.',
+      'Bantu di posko dengan pendataan korban sambil meminta petugas klinis mengerjakan semua pertolongan.',
+      'Atur urutan penanganan mandiri berdasarkan pengalaman, lalu cocokkan daftar dengan petugas posko.',
+      'Tetap di lokasi semula dan sebarkan informasi bantuan sampai penugasan tertulis diterbitkan.',
+    ],
+    explanation: 'Pembelaan negara dalam keadaan darurat dapat diwujudkan melalui kontribusi sesuai kompetensi dan koordinasi. Rujukan menjaga keselamatan korban. Bertindak sendiri berpotensi menggandakan tugas atau mengganggu prioritas posko.',
+  },
+  19: {
+    prompt: 'Balai warga dipakai untuk kegiatan budaya. Kelompok besar meminta Sabtu setiap pekan karena pesertanya lebih banyak. Kelompok kecil hanya bisa hadir pada dua Sabtu tertentu. Kebijakan mana yang paling mencerminkan Bhinneka Tunggal Ika?',
+    options: [
+      'Dengarkan kebutuhan tiap kelompok dan jadwalkan pemakaian melalui kriteria akses yang disepakati bersama.',
+      'Bagikan jumlah Sabtu yang sama melalui undian agar proses terlihat setara bagi semua kelompok.',
+      'Utamakan kelompok terbesar dan sediakan ruang lain bagi kelompok kecil pada hari kerja.',
+      'Pertahankan giliran lama, kemudian buka kesempatan bertukar jadwal bagi kelompok yang mengajukan permintaan.',
+      'Gabungkan kegiatan pada Sabtu yang sama dan bagi waktu berdasarkan perkiraan jumlah peserta.',
+    ],
+    explanation: 'Kriteria akses yang disepakati memberi tempat bagi kebutuhan yang berbeda. Pembagian jumlah slot yang sama belum menjamin kelompok yang hanya tersedia pada hari tertentu benar-benar bisa berpartisipasi.',
+  },
+  22: {
+    prompt: 'Sebuah kabupaten merancang standar teknis untuk layanan yang menjadi kewenangannya. Rancangan itu membatasi akses yang sudah dijamin oleh peraturan nasional. Apa yang tepat dalam kerangka Negara Kesatuan Republik Indonesia?',
+    options: [
+      'Sesuaikan standar daerah dengan aturan nasional sambil mempertahankan ruang pengaturan sesuai kewenangannya.',
+      'Jalankan standar daerah lebih dahulu karena layanan tersebut dibiayai dari anggaran kabupaten.',
+      'Minta pemerintah pusat mengambil alih semua aspek layanan agar aturan tidak lagi berbeda.',
+      'Terapkan pembatasan hanya untuk warga luar kabupaten dan minta evaluasi setelah satu tahun.',
+      'Berlakukan rancangan kepada pemohon baru, sementara pengguna lama mengikuti aturan nasional.',
+    ],
+    explanation: 'Otonomi memungkinkan daerah mengatur urusan yang menjadi kewenangannya dalam kerangka NKRI. Standar daerah dapat mengatur pelaksanaan, tetapi harus disesuaikan jika membatasi akses yang dijamin aturan nasional.',
+  },
+  27: {
+    prompt: 'Pengumuman layanan: “Loket tutup pada Jumat untuk pemeliharaan. Pengajuan daring tetap diterima, tetapi verifikasi baru dilakukan Senin. Pemohon yang sudah memiliki jadwal Jumat akan mendapat jadwal pengganti melalui surel.” Kalimat petunjuk mana yang paling tepat untuk dibagikan ulang?',
+    options: [
+      'Ajukan permohonan daring pada Jumat jika perlu. Verifikasi dilakukan mulai Senin. Cek surel jika sudah terjadwal Jumat.',
+      'Ajukan secara daring pada Jumat agar verifikasi berjalan hari itu. Pemohon yang terjadwal menunggu surel pengganti.',
+      'Tunda semua pengajuan hingga Senin. Pemohon yang sudah terjadwal Jumat dapat menggunakan jadwal lamanya.',
+      'Ajukan daring pada Jumat, tetapi kunjungi loket Sabtu jika sebelumnya memiliki jadwal layanan pada Jumat.',
+      'Ajukan ulang permohonan pada Senin bila pernah mendapat jadwal Jumat. Pengiriman daring Jumat tetap terbuka.',
+    ],
+    explanation: 'Petunjuk yang tepat mempertahankan tiga informasi yang berbeda: pengajuan daring tetap dibuka, verifikasi baru dilakukan Senin, dan jadwal Jumat yang sudah ada akan diganti melalui surel.',
+  },
+  29: {
+    prompt: 'Bacalah ringkasan ini. “Kelurahan A menerima 120 aduan bulan lalu dan 90 bulan ini. Jumlah kanal pengaduan juga berkurang dari tiga menjadi satu. Belum ada survei kualitas layanan.” Judul laporan mana yang paling tepat?',
+    options: [
+      'Aduan Kelurahan A Menurun Saat Kanal Pengaduan Berkurang',
+      'Warga Kelurahan A Semakin Puas dengan Layanan',
+      'Penutupan Kanal Terbukti Menekan Jumlah Masalah Warga',
+      'Satu Kanal Pengaduan Lebih Efektif bagi Warga',
+      'Masalah Layanan Kelurahan A Turun Seperempat',
+    ],
+    explanation: 'Teks melaporkan penurunan jumlah aduan bersamaan dengan berkurangnya kanal. Data tersebut belum menunjukkan kepuasan, efektivitas kanal, penurunan masalah yang sebenarnya, atau hubungan sebab-akibat.',
+  },
+  30: {
+    prompt: '“Setelah jadwal ruang tunggu diubah, waktu tunggu turun dari 40 menjadi 30 menit. Angka itu hanya berasal dari dua hari pelayanan, dan jumlah pengunjung pada kedua hari tersebut lebih sedikit dari biasanya.” Kalimat penutup laporan yang paling tepat adalah …',
+    options: [
+      'Waktu tunggu turun pada periode pengamatan. Pantau hari dengan volume normal sebelum menilai dampak jadwal.',
+      'Jadwal baru dapat dinyatakan efektif karena waktu tunggu berkurang seperempat pada dua hari pengamatan.',
+      'Dari data tersebut, jumlah pengunjung yang lebih rendah merupakan penyebab utama penurunan waktu tunggu.',
+      'Penurunan selama dua hari cukup untuk menetapkan 30 menit sebagai target kinerja setiap hari.',
+      'Jadwal telah berubah dan waktu tunggu turun, sehingga pengamatan berikutnya cukup mencatat keluhan warga.',
+    ],
+    explanation: 'Dua hari dengan volume tidak biasa memberi bukti awal, tetapi belum cukup untuk memisahkan pengaruh jadwal dari jumlah pengunjung. Pengamatan pada volume normal relevan untuk menilai dampaknya.',
+  },
+  35: {
+    prompt: 'Loket A berkasnya diperiksa sebelum antre sehingga rata-rata 18 menit. Loket B menerapkan cara yang sama dengan rata-rata 20 menit. Loket C tanpa pemeriksaan awal mencatat 33 menit. Jumlah petugas dan pemohon sebanding. Jika cara yang sama diuji di loket C, perkiraan mana yang paling didukung?',
+    options: [
+      'Waktu tunggu kemungkinan turun, tetapi besar penurunannya masih perlu diukur.',
+      'Waktu tunggu akan menjadi tepat 19 menit, rata-rata loket A dan B.',
+      'Waktu tunggu tetap 33 menit karena kebijakan antrean tidak mengubah jumlah petugas.',
+      'Waktu tunggu hanya akan turun jika jumlah pemohon juga ikut berkurang.',
+      'Waktu tunggu akan turun menjadi paling lama 18 menit karena loket C mulai dari kondisi paling lambat.',
+    ],
+    explanation: 'A dan B sama-sama memakai pemeriksaan awal dan mencatat waktu lebih rendah pada kondisi yang sebanding. Pola mendukung arah perubahan yang diperkirakan, tetapi tidak menentukan angka hasil uji C.',
+  },
+  38: {
+    prompt: 'Dalam tiga uji coba, pengguna layanan dengan janji temu yang menerima pengingat sehari sebelumnya hadir tepat waktu sebanyak 77%, 80%, dan 75%. Pada kelompok tanpa pengingat, angkanya 62%, 66%, dan 60%. Kedua kelompok menggunakan layanan yang sama. Generalisasi mana yang paling didukung?',
+    options: [
+      'Pada kondisi serupa, ketepatan waktu cenderung lebih tinggi pada kelompok yang menerima pengingat.',
+      'Jika kelak dikirim ke semua pengguna, pengingat menaikkan ketepatan waktu tepat 15 poin persentase.',
+      'Ketepatan waktu kelompok tanpa pengingat turun secara konsisten dari uji pertama sampai ketiga.',
+      'Perbedaan paling kecil muncul pada uji ketiga karena persentase kedua kelompok sama-sama terendah.',
+      'Temuan tersebut membuktikan bahwa pengingat adalah satu-satunya penentu ketepatan waktu kedatangan.',
+    ],
+    explanation: 'Dalam ketiga uji coba, kelompok dengan pengingat memiliki persentase lebih tinggi. Selisihnya 15, 14, dan 15 poin persentase. Data mendukung kecenderungan pada kondisi serupa, bukan efek yang pasti atau penyebab tunggal.',
+  },
+  41: {
+    prompt: 'Lima map P, Q, R, S, dan T berjajar. Q tepat di kiri R. S tepat di kiri T. P tidak berada di ujung dan posisinya di kiri Q. Urutan dari kiri ke kanan yang memenuhi semua syarat adalah …',
+    options: ['S, T, P, Q, R', 'P, Q, R, S, T', 'S, P, T, Q, R', 'Q, R, P, S, T', 'S, T, Q, P, R'],
+    explanation: 'Anggap QR dan ST masing-masing sebagai satu pasangan. P berada sebelum QR dan tidak boleh di ujung. Satu-satunya susunan blok yang memenuhi kedua kondisi itu adalah ST, P, QR.',
+  },
+  54: {
+    prompt: 'Empat petugas memeriksa 96 berkas dalam tiga jam dengan laju tetap dan setara. Besok lima petugas tersedia selama empat jam, tetapi dua di antaranya mengikuti rapat pada jam pertama. Jika ada 175 berkas, berapa yang belum diperiksa saat jam kerja berakhir?',
+    options: ['31 berkas', '15 berkas', '23 berkas', '39 berkas', '47 berkas'],
+    explanation: 'Lajunya 96 ÷ (4 × 3) = 8 berkas per petugas per jam. Besok tersedia 3 + (5 × 3) = 18 jam-petugas, sehingga 144 berkas selesai dan 175 − 144 = 31 berkas tersisa.',
+  },
+  59: {
+    prompt: 'Perhatikan perpindahan persegi isi pada setiap bingkai. Bingkai kelima yang melanjutkan pola adalah …',
+    options: ['■□□', '□■□', '□□■', '■■□', '□□□'],
+    explanation: 'Posisi persegi isi berturut-turut adalah 1, 2, 3, lalu 2. Perpindahan satu tempat berbalik arah setelah mencapai ujung kanan. Dari posisi 2 pada bingkai keempat, perpindahan berikutnya menuju posisi 1.',
+    figure: ['■□□', '□■□', '□□■', '□■□', '?'],
+  },
+  61: {
+    prompt: 'Terapkan perubahan dari bingkai pertama ke bingkai kedua pada bingkai ketiga. Hasilnya adalah …',
+    options: ['□○■■', '■○□■', '□□●■', '■■□○', '○□■■'],
+    explanation: 'Urutan semua bentuk dibalik dari kiri ke kanan tanpa mengubah jenis atau isi bentuknya. Tiga simbol berbeda pada contoh membedakan pencerminan dari rotasi posisi. Membalik ■, ■, ○, □ menghasilkan □, ○, ■, ■.',
+    figure: ['■□●', '●□■', '■■○□', '?'],
+  },
+  63: {
+    prompt: 'Pada setiap baris matriks, pasangan pola di dua sel awal menentukan isi sel ketiga. Pilih sel kanan bawah.',
+    options: ['●■', '■●', '●△■', '△△', '△■'],
+    explanation: 'Bentuk yang sama di kedua sel awal dihilangkan. Bentuk yang berbeda disusun dengan sisa dari sel pertama di depan. Pada baris ketiga, dua segitiga hilang sehingga tinggal lingkaran isi lalu persegi isi.',
+    figure: ['●○', '○□', '●□', '■▲', '▲○', '■○', '●△', '△■', '?'],
+  },
+  64: {
+    prompt: 'Setiap sel berisi satu panah dan satu lingkaran. Lengkapi sel terakhir dengan memperhatikan kedua perubahan.',
+    options: ['↑●', '↑○', '→●', '←●', '↓○'],
+    explanation: 'Dari kiri ke kanan, panah berputar 90° searah jarum jam dan lingkaran berubah antara isi dan kosong. Sel sebelum bagian kosong berisi ←○, sehingga sel terakhir adalah ↑●.',
+    figure: ['↑●', '→○', '↓●', '→○', '↓●', '←○', '↓●', '←○', '?'],
+  },
+  66: {
+    prompt: 'Warga kesulitan mengisi formulir dan antrean mulai panjang. Meja bantuan memiliki petugas dan dapat membantu tanpa menghilangkan nomor antrean. Formulir memuat data pribadi. Apa tindakan Anda?',
+    options: [
+      'Hubungkan warga ke meja bantuan agar pengisian dibantu dan nomor antrean tetap berlaku.',
+      'Bantu secara privat saat gilirannya tiba meski waktu pelayanan di loket bertambah.',
+      'Berikan contoh tanpa data pribadi dan tawarkan kesempatan bertanya setelah ia mencobanya.',
+      'Minta warga membaca panduan sendiri dan menunggu panggilan sesuai nomor yang dimiliki.',
+      'Tawarkan jadwal baru ketika loket lebih lengang dan berikan formulir untuk dibawa pulang.',
+    ],
+    explanation: 'Meja bantuan memenuhi tiga kebutuhan dalam kasus ini: privasi, bantuan langsung, dan kelancaran antrean. Bantuan privat di loket juga responsif, tetapi menambah waktu layanan. Contoh dan panduan memberi dukungan berkurang. Penjadwalan ulang menunda layanan yang sebenarnya dapat dibantu saat itu.',
+  },
+  74: {
+    prompt: 'Dua unit mengirim data triwulan dengan format dan definisi “berkas selesai” yang berbeda. Rekap harus siap minggu depan. Kedua unit bisa menunjuk penghubung. Apa langkah paling efektif untuk memulai penyelarasan?',
+    options: [
+      'Sepakati definisi dan format bersama penghubung, lalu tentukan pemilik data dan tenggat pengiriman.',
+      'Buat rancangan format dan definisi berdasarkan pedoman, lalu minta masukan kedua unit.',
+      'Petakan perbedaan kedua berkas lalu mintakan klarifikasi kepada tiap unit secara terpisah.',
+      'Samakan tata letak kedua berkas dan catat kolom yang masih memiliki pengertian berbeda.',
+      'Sajikan rekap tiap unit secara terpisah dengan catatan bahwa data belum dapat dibandingkan.',
+    ],
+    explanation: 'Kesepakatan bersama mengatasi definisi, format, dan tanggung jawab dalam waktu yang tersedia. Rancangan untuk ditinjau adalah awal yang baik, tetapi belum memberi komitmen bersama. Klarifikasi terpisah membantu memahami masalah, sementara penyamaan tata letak dan rekap terpisah belum menghasilkan ukuran yang dapat dibandingkan.',
+  },
+  83: {
+    prompt: 'Saat tim membahas keluhan warga, seorang rekan menyimpulkan bahwa pendatang dari wilayah tertentu selalu sulit diajak bekerja sama. Komentar itu mulai memengaruhi usulan pelayanan. Anda memimpin rapat. Apa yang Anda lakukan?',
+    options: [
+      'Luruskan generalisasi di rapat, lalu minta tim menguji tiap usulan dengan bukti keluhan.',
+      'Minta tim menahan kesimpulan sampai catatan layanan tersedia, kemudian bicarakan generalisasi secara pribadi.',
+      'Tunda keputusan agar tim punya waktu memisahkan masukan faktual dari kesan pribadi.',
+      'Undang tim mengevaluasi kembali pelayanan setelah rapat dan lanjutkan pembahasan dengan agenda berikutnya.',
+      'Catat pendapat sebagai salah satu masukan dan masukkan kembali ke rapat evaluasi berikutnya.',
+    ],
+    explanation: 'Karena komentar sudah memengaruhi keputusan, pemimpin dapat langsung mengoreksi generalisasi dan menguji usulan dengan bukti. Menahan kesimpulan juga mencegah keputusan prematur, tetapi dampak komentar belum dibahas bersama. Penundaan atau pencatatan saja memberi perlindungan yang lebih terbatas.',
+  },
+  90: {
+    prompt: 'Arsip digital resmi wajib dipakai mulai Senin. Rekan Anda belum pernah menggunakannya dan ada dokumen warga yang harus diproses pada hari pertama. Lingkungan latihan tanpa data pribadi sudah tersedia. Apa langkah terbaik?',
+    options: [
+      'Latih proses utama dengan data contoh, lalu dampingi rekan saat memproses berkas awal.',
+      'Tunjukkan satu alur dengan data contoh dan siapkan panduan untuk dipakai Senin.',
+      'Bagikan panduan resmi dan jadwalkan sesi tanya jawab setelah hari pertama selesai.',
+      'Sarankan rekan memakai waktu senggang untuk mencoba fitur latihan secara mandiri.',
+      'Tawarkan menangani berkas pertama sendiri agar rekan bisa membaca panduan di sela pekerjaan.',
+    ],
+    explanation: 'Latihan aman dan pendampingan di hari pertama mengurangi kesalahan sambil membangun kemandirian. Demonstrasi dan panduan memberi bekal, tetapi belum memastikan rekan mampu menjalankan alurnya. Menunda bantuan atau mengambil alih tugas membantu lebih sedikit terhadap adaptasi rekan.',
+  },
+  95: {
+    prompt: 'Warga gagal mengunggah berkas dari ponsel lama dan tenggatnya sore ini. Loket resmi dapat menerima berkas hari ini. Tim teknis meminta jenis perangkat dan langkah untuk mengulang masalah. Apa tindakan terbaik?',
+    options: [
+      'Arahkan warga ke loket dan kirim rincian kegagalan yang diperlukan tim teknis.',
+      'Jelaskan pilihan loket kepada warga lalu laporkan gangguan secara umum kepada pengelola.',
+      'Bantu warga mencoba peramban lain dan beri rincian lokasi loket jika masih gagal.',
+      'Kumpulkan rincian perangkat dan tunggu arahan teknis sebelum menyarankan jalur lain.',
+      'Sarankan warga memakai ponsel lain agar berkas dapat dikirim sebelum tenggat.',
+    ],
+    explanation: 'Rujukan langsung ke loket mengurangi risiko melewati tenggat, sementara rincian teknis membantu perbaikan. Laporan umum kurang mudah ditindaklanjuti. Percobaan peramban dapat membantu, tetapi menambah waktu sebelum memakai jalur yang sudah tersedia.',
+  },
+  99: {
+    prompt: 'Atasan meminta ringkasan untuk rapat dalam 30 menit dan mengizinkan data parsial, asalkan angka belum terverifikasi tidak dipakai dalam keputusan. Dua indikator sudah diperiksa, satu masih perlu konfirmasi. Apa tindakan terbaik?',
+    options: [
+      'Kirim dua indikator terverifikasi, tandai indikator tertunda, dan beri jadwal pembaruannya.',
+      'Kirim dua indikator terverifikasi dan hubungi pemeriksa untuk meminta konfirmasi setelah rapat.',
+      'Sampaikan progres pemeriksaan sebelum rapat dan tawarkan ringkasan lengkap setelah konfirmasi.',
+      'Minta penundaan penggunaan ringkasan sampai seluruh indikator tersedia dalam satu dokumen.',
+      'Berikan gambaran umum dari laporan sebelumnya dan jelaskan bahwa angka terbaru menyusul.',
+    ],
+    explanation: 'Atasan mengizinkan laporan parsial. Respons bernilai 5 menyediakan data yang siap dipakai, menjelaskan bagian yang masih kosong, dan memberi waktu tindak lanjut. Respons bernilai 4 juga memberi data siap pakai, tetapi tidak menyatakan kapan rapat dapat memperoleh pelengkapnya. Pilihan lain kurang memenuhi kebutuhan rapat.',
+  },
+  102: {
+    prompt: 'Dalam dua serah terima, arsip tidak lengkap karena tim pengirim dan penerima memakai daftar cek berbeda. Serah terima berikutnya besok, dan kedua tim dapat berkoordinasi hari ini. Apa tindakan terbaik?',
+    options: [
+      'Satukan daftar cek bersama kedua tim dan uji dengan satu berkas sebelum serah terima.',
+      'Kirim daftar cek gabungan kepada kedua tim dan minta persetujuan sebelum dipakai besok.',
+      'Gunakan daftar tim penerima sebagai pemeriksaan tambahan untuk serah terima besok.',
+      'Minta setiap pengirim meninjau ulang berkas memakai daftar yang saat ini digunakan timnya.',
+      'Tambahkan waktu serah terima untuk melengkapi berkas yang ditemukan belum sesuai.',
+    ],
+    explanation: 'Daftar bersama menyelesaikan perbedaan standar, dan uji satu berkas memeriksa apakah standar itu dapat dijalankan. Distribusi daftar tanpa uji masih mungkin menyisakan tafsir berbeda. Pemeriksaan tambahan atau alokasi waktu membantu menangkap masalah, tetapi belum memperbaiki penyebabnya.',
+  },
+  104: {
+    prompt: 'Di grup panitia, seorang anggota mengajak petugas menahan akses layanan bagi warga yang menolak mengikuti pandangan kelompoknya. Anda anggota panitia, dan mekanisme pelaporan internal tersedia. Apa respons yang paling tepat?',
+    options: [
+      'Tolak pembatasan layanan, jaga akses warga, dan laporkan ajakan pemaksaan melalui mekanisme internal.',
+      'Jelaskan kewajiban melayani warga dan minta ketua panitia menindaklanjuti pesan itu.',
+      'Tanyakan maksud pengirim secara pribadi dan sarankan agar ajakan tersebut ditarik.',
+      'Minta pengelola grup mengingatkan aturan percakapan tanpa membahas akses layanan.',
+      'Bawa usulan itu ke agenda rapat berikutnya agar panitia dapat membahas dampaknya bersama.',
+    ],
+    explanation: 'Ajakan tersebut menyasar akses warga sehingga perlu ditolak dan ditangani melalui mekanisme yang tersedia. Menyampaikan masalah ke ketua juga tepat tetapi belum memastikan perlindungan akses langsung. Klarifikasi, moderasi, atau penundaan rapat saja kurang memadai ketika risiko pembatasan sudah jelas.',
+  },
+};

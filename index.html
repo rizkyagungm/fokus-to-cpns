@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="Lima paket simulasi Tryout SKD CPNS 2026/2027. Setiap paket berisi 110 soal TWK, TIU, dan TKP dengan penilaian sesuai KepmenPANRB 674/2026.">
+  <title>Fokus Tryout | SKD CPNS 2026/2027</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./" aria-label="Fokus Tryout, beranda"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Fokus<span class="brand-tail">Tryout</span></a>
+      <span class="edition">CPNS 2026/2027</span>
+      <a class="reference" href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf" target="_blank" rel="noopener">Acuan resmi <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="app" class="shell">
+    <div id="setup">
+      <div class="setup-grid">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-content">
+            <h1 id="hero-title">Simulasi SKD<br>CPNS</h1>
+            <p>Lima paket latihan dengan alur ujian CAT, dari hitung mundur hingga pembahasan.</p>
+          </div>
+          <div class="hero-stats" aria-label="Ringkasan paket">
+            <div><strong>110</strong><span>Soal per paket</span></div>
+            <div><strong id="hero-duration">100</strong><span>Menit</span></div>
+            <div><strong>550</strong><span>Skor maksimum</span></div>
+          </div>
+          <div class="hero-print" aria-hidden="true"></div>
+        </section>
+        <section class="panel setup-panel" aria-labelledby="setup-title">
+          <h2 id="setup-title">Siapkan tryout</h2>
+          <p>Pilih paket latihan dan kategori kebutuhan.</p>
+          <form id="setup-form">
+            <label for="package">Paket soal</label>
+            <select id="package" name="package"><option value="1">Paket 1</option></select>
+            <label for="category">Kategori kebutuhan</label>
+            <select id="category" name="category"><option value="umum">Kebutuhan umum</option></select>
+            <label class="check" id="vision-row" hidden><input type="checkbox" id="vision"> Disabilitas sensorik netra (130 menit)</label>
+            <div class="threshold" id="threshold">
+              <span>Ambang batas simulasi</span>
+              <div id="threshold-values">TWK ≥ 65, TIU ≥ 80, TKP ≥ 166</div>
+            </div>
+            <button class="button primary start" id="start" type="submit" disabled>Mulai tryout</button>
+            <p class="setup-note">Tanpa akun. Progres tersimpan di browser ini.</p>
+          </form>
+          <noscript><p>Aktifkan JavaScript untuk memulai tryout.</p></noscript>
+        </section>
+      </div>
+      <section class="materials" aria-labelledby="materials-title">
+        <div class="section-heading"><h2 id="materials-title">Materi yang diujikan</h2><span>SKD Tahun Anggaran 2026</span></div>
+        <div class="material-list">
+          <article><div class="material-meta"><strong>TWK</strong><span>30 soal</span></div><h3>Wawasan Kebangsaan</h3><p>Nasionalisme, integritas, bela negara, empat konsensus kebangsaan, dan Bahasa Indonesia.</p></article>
+          <article><div class="material-meta"><strong>TIU</strong><span>35 soal</span></div><h3>Intelegensia Umum</h3><p>Penalaran verbal, numerik, dan figural, termasuk penalaran induktif dan matriks.</p></article>
+          <article><div class="material-meta"><strong>TKP</strong><span>45 soal</span></div><h3>Karakteristik Pribadi</h3><p>Pelayanan publik, jejaring kerja, sosial budaya, adaptasi TIK, profesionalisme, dan anti radikalisme.</p></article>
+        </div>
+      </section>
+    </div>
+    <div id="workspace" hidden></div>
+    <p id="storage-notice" class="notice" role="status" hidden>Penyimpanan browser tidak tersedia. Pertahankan halaman ini tetap terbuka agar progres sesi tidak hilang.</p>
+  </main>
+  <footer class="shell footer"><span>Fokus Tryout (simulasi independen)</span><a href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf#page=15" target="_blank" rel="noopener">KepmenPANRB 674/2026 <span aria-hidden="true">↗</span></a></footer>
+  <dialog id="confirm" aria-labelledby="confirm-title" aria-describedby="confirm-note">
+    <h1 id="confirm-title">Akhiri tryout?</h1>
+    <p id="confirm-note"></p>
+    <form method="dialog" class="dialog-actions">
+      <button class="button secondary" value="cancel" autofocus>Batal</button>
+      <button class="button primary" value="finish">Kirim jawaban</button>
+    </form>
+  </dialog>
+</body>
+</html>
